@@ -1,0 +1,7 @@
+torch
+tensorflow
+langchain
+pypdf
+faiss-cpu
+sentence-transformers
+transformers
